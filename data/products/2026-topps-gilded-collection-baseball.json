@@ -3636,6 +3636,7 @@
       "group": "Insert",
       "set": "24K",
       "rc": false,
+      "pulled": true,
       "tags": [],
       "note": ""
     },
@@ -3769,6 +3770,7 @@
       "group": "Insert",
       "set": "24K",
       "rc": true,
+      "pulled": true,
       "tags": [],
       "note": ""
     },
@@ -3803,6 +3805,7 @@
       "group": "Insert",
       "set": "24K",
       "rc": true,
+      "pulled": true,
       "tags": [],
       "note": ""
     },
