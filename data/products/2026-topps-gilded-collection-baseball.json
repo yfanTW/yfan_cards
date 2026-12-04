@@ -3790,6 +3790,7 @@
       "group": "Insert",
       "set": "24K",
       "rc": true,
+      "pulled": true,
       "tags": [],
       "note": ""
     },
