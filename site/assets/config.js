@@ -7,4 +7,8 @@ window.SITE_CONFIG = {
   // the GA4 ID above, and GA4 must then be configured inside Tag Manager.
   // Leave both empty to turn analytics off.
   gtmContainerId: "",
+
+  // 通報按鈕：Google Apps Script 網頁應用程式的網址（https://script.google.com/macros/s/.../exec）。
+  // 設定方法見管理工具 repo 的 REPORTS_SETUP.md。留空 = 不顯示通報按鈕。
+  reportEndpoint: "",
 };

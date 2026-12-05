@@ -12,6 +12,7 @@
 <div class="wrap">
   <nav class="topnav">
     <a href="index.html">← 所有產品</a><span class="sp"></span>
+    <button class="pill-link" id="reportbtn" type="button" data-report="" hidden>📣 通報</button>
     <a class="pill-link" href="favorites.html">♥ 我的最愛</a>
   </nav>
   <h1 id="title">載入中…</h1>
@@ -391,6 +392,8 @@ document.addEventListener("click", e => {
     if (!/^[a-z0-9-]+$/.test(slug)) throw new Error("網址缺少產品代號");
     await loadTeams();
     PROD = await loadJSON("products/" + slug + ".json");
+    REPORT_CTX = { product: PROD.name, sets: new Set(PROD.pulled_sets || []), cards: Object.fromEntries(PROD.cards.map(c => [c.id, c])) };
+    $("reportbtn").hidden = !reportOn();
     document.title = PROD.name + " Checklist";
     track("view_product", { product: slug });
     $("title").textContent = PROD.name;
