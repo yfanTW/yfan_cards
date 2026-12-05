@@ -3661,7 +3661,9 @@
       "rc": true,
       "pulled": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "ref_image": "images/cards/2026-topps-gilded-collection-baseball/24k__24k-cd.webp",
+      "ref_image_v": 1796484907
     },
     {
       "id": "24k/24k-cj",
@@ -3772,7 +3774,9 @@
       "rc": true,
       "pulled": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "ref_image": "images/cards/2026-topps-gilded-collection-baseball/24k__24k-kg.webp",
+      "ref_image_v": 1796484918
     },
     {
       "id": "24k/24k-km",
@@ -3795,7 +3799,9 @@
       "rc": true,
       "pulled": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "ref_image": "images/cards/2026-topps-gilded-collection-baseball/24k__24k-ko.webp",
+      "ref_image_v": 1796484928
     },
     {
       "id": "24k/24k-mm",
@@ -3807,7 +3813,9 @@
       "rc": true,
       "pulled": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "ref_image": "images/cards/2026-topps-gilded-collection-baseball/24k__24k-mm.webp",
+      "ref_image_v": 1796484935
     },
     {
       "id": "24k/24k-nm",
@@ -3819,7 +3827,9 @@
       "rc": true,
       "pulled": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "ref_image": "images/cards/2026-topps-gilded-collection-baseball/24k__24k-nm.webp",
+      "ref_image_v": 1796484941
     },
     {
       "id": "24k/24k-ra",
@@ -3864,7 +3874,9 @@
       "rc": false,
       "pulled": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "ref_image": "images/cards/2026-topps-gilded-collection-baseball/24k__24k-so.webp",
+      "ref_image_v": 1796484947
     },
     {
       "id": "24k/24k-ss",
