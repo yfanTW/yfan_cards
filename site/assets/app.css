@@ -196,3 +196,13 @@ textarea.input { width: 100%; min-height: 90px; font-family: ui-monospace, Conso
   .ttable .tfull { display: none; }
   .ttable td, .ttable th { padding: 7px 8px; }
 }
+
+/* Reference image of a pulled card */
+.refimg { border: 0; background: rgba(255,255,255,0.1); border-radius: 4px; padding: 2px 6px; font-size: 15px; line-height: 20px; cursor: pointer; margin-right: 2px; }
+.refimg:hover { background: rgba(255,255,255,0.22); }
+.refimg-dlg { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,0.85); display: grid; place-items: center; padding: 16px; }
+.refimg-dlg[hidden] { display: none; }
+.refimg-dlg figure { margin: 0; max-width: 100%; text-align: center; }
+.refimg-dlg img { max-width: min(92vw, 720px); max-height: 82vh; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.refimg-dlg figcaption { color: #e5e7eb; margin-top: 10px; font-size: 14px; }
+.refimg-x { position: absolute; top: 12px; right: 14px; border: 0; background: rgba(255,255,255,0.15); color: #fff; width: 36px; height: 36px; border-radius: 50%; font-size: 16px; cursor: pointer; }

@@ -100,7 +100,7 @@ function cardRow(slug, card, idx) {
       <div class="meta">${esc(card.set)}${card.note ? " · " + esc(card.note) : ""}</div>
     </div>
     <div class="team">${teams.map(t => `<span class="abbr" style="background:${esc(teamInfo(t).color)}">${esc(teamInfo(t).abbr)}</span>`).join("")}<span class="full">${esc(card.team)}</span></div>
-    <div class="icons">${stars}<button class="icon heart ${Fav.hasCard(slug, card) ? "on" : ""}" data-act="card" data-k="${esc(slug)}|${idx}" title="最愛卡片" aria-label="最愛卡片">${Fav.hasCard(slug, card) ? "♥" : "♡"}</button></div>
+    <div class="icons">${card.ref_image ? `<button class="refimg" data-refimg="${esc(DATA_BASE + card.ref_image)}?v=${esc(card.ref_image_v || "")}" data-cap="${esc("#" + card.no + " " + card.player)}" title="參考圖片" aria-label="參考圖片">🖼</button>` : ""}${stars}<button class="icon heart ${Fav.hasCard(slug, card) ? "on" : ""}" data-act="card" data-k="${esc(slug)}|${idx}" title="最愛卡片" aria-label="最愛卡片">${Fav.hasCard(slug, card) ? "♥" : "♡"}</button></div>
   </div>`;
 }
 
@@ -130,3 +130,22 @@ function confirmDialog(message, opt = {}) {
     d.showModal(); ok.focus();
   });
 }
+
+// Reference image lightbox: any [data-refimg] button opens it. Runs in the capture phase and
+// stops the click, so page-level [data-act] handlers never see it.
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-refimg]"); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  let d = document.getElementById("refimg-dlg");
+  if (!d) {
+    d = document.createElement("div"); d.id = "refimg-dlg"; d.className = "refimg-dlg";
+    d.innerHTML = `<figure><img alt=""><figcaption></figcaption></figure><button class="refimg-x" aria-label="關閉">✕</button>`;
+    d.addEventListener("click", ev => { if (ev.target.tagName !== "IMG") d.hidden = true; });
+    document.addEventListener("keydown", ev => { if (ev.key === "Escape") d.hidden = true; });
+    document.body.appendChild(d);
+  }
+  d.querySelector("img").src = b.dataset.refimg;
+  d.querySelector("figcaption").textContent = b.dataset.cap || "";
+  d.hidden = false;
+  if (typeof track === "function") try { track("ref_image_open", { card: b.dataset.cap }); } catch (_) {}
+}, true);
