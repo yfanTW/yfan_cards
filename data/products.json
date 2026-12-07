@@ -98,6 +98,15 @@
       "updated": "2026-11-26",
       "image": "images/2026-bowman-baseball.webp",
       "image_v": 1795690651
+    },
+    {
+      "slug": "2026-topps-museum-collection-wbc",
+      "name": "2026 Topps Museum Collection World Baseball Classic",
+      "year": 2026,
+      "brand": "",
+      "sport": "Baseball",
+      "release_date": "",
+      "updated": "2026-12-08"
     }
   ]
 }
