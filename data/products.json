@@ -1,6 +1,17 @@
 {
   "products": [
     {
+      "slug": "2026-topps-museum-collection-wbc",
+      "name": "2026 Topps Museum Collection World Baseball Classic",
+      "year": 2026,
+      "brand": "",
+      "sport": "Baseball",
+      "release_date": "",
+      "updated": "2026-12-08",
+      "image": "images/2026-topps-museum-collection-wbc.webp",
+      "image_v": 1796664173
+    },
+    {
       "slug": "2026-topps-chrome-update-series-baseball",
       "name": "2026 Topps Chrome Update Series Baseball",
       "year": 2026,
@@ -98,15 +109,6 @@
       "updated": "2026-11-26",
       "image": "images/2026-bowman-baseball.webp",
       "image_v": 1795690651
-    },
-    {
-      "slug": "2026-topps-museum-collection-wbc",
-      "name": "2026 Topps Museum Collection World Baseball Classic",
-      "year": 2026,
-      "brand": "",
-      "sport": "Baseball",
-      "release_date": "",
-      "updated": "2026-12-08"
     }
   ]
 }
