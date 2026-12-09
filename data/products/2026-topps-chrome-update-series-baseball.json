@@ -15396,8 +15396,11 @@
       "group": "Autograph Relic",
       "set": "MLB Debut Patch Autographs",
       "rc": true,
+      "pulled": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "ref_image": "images/cards/2026-topps-chrome-update-series-baseball/mlb-debut-patch-autographs__rdpa-ac.webp",
+      "ref_image_v": 1796815827
     },
     {
       "id": "mlb-debut-patch-autographs/rdpa-af",
