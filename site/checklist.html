@@ -400,10 +400,14 @@ document.addEventListener("click", e => {
     REPORT_CTX = { product: PROD.name, sets: new Set(PROD.pulled_sets || []), cards: Object.fromEntries(PROD.cards.map(c => [c.id, c])) };
     $("reportbtn").hidden = !reportOn();
     $("bdbtn").hidden = !(PROD.pulled_sets || []).length;
-    $("bdbtn").onclick = () => {
+    $("bdbtn").onclick = async () => {
       const ps = PROD.pulled_sets || [];
       const set = ps.includes(S.set) ? S.set : ps[0];
-      Breakdown.open({ product: PROD.name, set, teams: TEAMS, cards: PROD.cards.filter(c => c.set === set) });
+      const repo = (window.SITE_CONFIG || {}).dataRepo || "yfanTW/yfan_cards";
+      $("bdbtn").disabled = true;
+      const updated = repo ? await Breakdown.lastCommit(repo, `data/products/${slug}.json`) : null;
+      $("bdbtn").disabled = false;
+      Breakdown.open({ product: PROD.name, set, teams: TEAMS, cards: PROD.cards.filter(c => c.set === set), updated });
     };
     document.title = PROD.name + " Checklist";
     track("view_product", { product: slug });
