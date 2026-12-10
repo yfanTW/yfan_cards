@@ -15,6 +15,7 @@
 <div class="wrap">
   <nav class="topnav">
     <a href="index.html">← 所有產品</a><span class="sp"></span>
+    <button class="pill-link" id="bdbtn" type="button" hidden title="產生 Pulled 子系列的球隊總覽圖">🖼 總覽圖</button>
     <button class="pill-link" id="reportbtn" type="button" data-report="" hidden>📣 通報</button>
     <a class="pill-link" href="favorites.html">♥ 我的最愛</a>
   </nav>
@@ -63,6 +64,7 @@
   <div id="list"></div>
 </div>
 <script src="assets/common.js"></script>
+<script src="assets/breakdown.js"></script>
 <script>
 const slug = new URLSearchParams(location.search).get("p") || "";
 let PROD = null;
@@ -397,6 +399,12 @@ document.addEventListener("click", e => {
     PROD = await loadJSON("products/" + slug + ".json");
     REPORT_CTX = { product: PROD.name, sets: new Set(PROD.pulled_sets || []), cards: Object.fromEntries(PROD.cards.map(c => [c.id, c])) };
     $("reportbtn").hidden = !reportOn();
+    $("bdbtn").hidden = !(PROD.pulled_sets || []).length;
+    $("bdbtn").onclick = () => {
+      const ps = PROD.pulled_sets || [];
+      const set = ps.includes(S.set) ? S.set : ps[0];
+      Breakdown.open({ product: PROD.name, set, teams: TEAMS, cards: PROD.cards.filter(c => c.set === set) });
+    };
     document.title = PROD.name + " Checklist";
     track("view_product", { product: slug });
     $("title").textContent = PROD.name;
