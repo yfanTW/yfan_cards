@@ -15773,7 +15773,10 @@
       "set": "MLB Debut Patch Autographs",
       "rc": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "pulled": true,
+      "ref_image": "images/cards/2026-topps-chrome-update-series-baseball/mlb-debut-patch-autographs__rdpa-cj.webp",
+      "ref_image_v": 1797011066
     },
     {
       "id": "mlb-debut-patch-autographs/rdpa-ck",
