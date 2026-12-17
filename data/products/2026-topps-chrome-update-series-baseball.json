@@ -17464,7 +17464,10 @@
       "set": "MLB Debut Patch Autographs",
       "rc": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "pulled": true,
+      "ref_image": "images/cards/2026-topps-chrome-update-series-baseball/mlb-debut-patch-autographs__rdpa-ti.webp",
+      "ref_image_v": 1797470037
     },
     {
       "id": "mlb-debut-patch-autographs/rdpa-tj",
@@ -17642,7 +17645,10 @@
       "set": "MLB Debut Patch Autographs",
       "rc": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "pulled": true,
+      "ref_image": "images/cards/2026-topps-chrome-update-series-baseball/mlb-debut-patch-autographs__rdpa-wbe.webp",
+      "ref_image_v": 1797470037
     },
     {
       "id": "mlb-debut-patch-autographs/rdpa-wd",
