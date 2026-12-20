@@ -109,6 +109,28 @@
       "updated": "2026-11-26",
       "image": "images/2026-bowman-baseball.webp",
       "image_v": 1795690651
+    },
+    {
+      "slug": "2025-topps-chrome-update-series-baseball",
+      "name": "2025 Topps Chrome Update Series Baseball",
+      "year": 2025,
+      "brand": "Topps",
+      "sport": "Baseball",
+      "release_date": "",
+      "updated": "2026-12-20",
+      "image": "images/2025-topps-chrome-update-series-baseball.webp",
+      "image_v": 1797773536
+    },
+    {
+      "slug": "2024-topps-chrome-update-series-baseball",
+      "name": "2024 Topps Chrome Update Series Baseball",
+      "year": 2024,
+      "brand": "Topps",
+      "sport": "Baseball",
+      "release_date": "",
+      "updated": "2026-12-20",
+      "image": "images/2024-topps-chrome-update-series-baseball.webp",
+      "image_v": 1797773874
     }
   ]
 }
