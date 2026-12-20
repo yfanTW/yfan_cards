@@ -16,16 +16,40 @@
   <nav class="topnav"><span class="sp"></span><a class="pill-link" href="favorites.html">♥ 我的最愛 <span id="favcount"></span></a></nav>
   <h1>球員卡 Checklist</h1>
   <div class="sub">選擇產品查看完整清單</div>
+  <div class="seg linetabs" id="lines"></div>
   <div class="panel"><input id="search" class="input" type="search" placeholder="搜尋產品…" style="width:100%"></div>
   <div id="list"></div>
 </div>
 <script src="assets/common.js"></script>
 <script>
 let PRODUCTS = [];
+let LINE = "All";
 const $ = id => document.getElementById(id);
+// Product line tabs. products.json may set "line" on a product; otherwise it is guessed from the name.
+const LINES = ["Bowman", "Flagship", "Chrome", "Premium", "Others"];
+function lineOf(p) {
+  if (LINES.includes(p.line)) return p.line;
+  const n = p.name || "";
+  if (/bowman/i.test(n)) return "Bowman";
+  if (/chrome/i.test(n)) return "Chrome";
+  if (/five star|museum|gilded|dynasty|tribute|sterling|triple threads|definitive|luminaries|transcendent|tier one|inception|clearly authentic|archives signature/i.test(n)) return "Premium";
+  if (/^\d{4}\s+topps\s+(baseball|series\s*[12]|update)(\b|$)|flagship|japan edition/i.test(n)) return "Flagship";
+  return "Others";
+}
+function renderTabs() {
+  const n = l => PRODUCTS.filter(p => l === "All" || lineOf(p) === l).length;
+  $("lines").innerHTML = ["All", ...LINES].map(l =>
+    `<button class="btn ${LINE === l ? "on" : ""}" data-v="${l}">${l === "All" ? "全部" : l} <span class="pcount">(${n(l)})</span></button>`).join("");
+}
+$("lines").addEventListener("click", e => {
+  const b = e.target.closest("[data-v]"); if (!b) return;
+  LINE = b.dataset.v; history.replaceState(null, "", LINE === "All" ? location.pathname : "#" + LINE);
+  renderTabs(); render();
+});
 function render() {
   const q = playerKey($("search").value);
-  const list = PRODUCTS.filter(p => playerKey(p.name + " " + (p.brand || "") + " " + (p.sport || "")).includes(q));
+  const list = PRODUCTS.filter(p => (LINE === "All" || lineOf(p) === LINE) &&
+    playerKey(p.name + " " + (p.brand || "") + " " + (p.sport || "")).includes(q));
   const years = [...new Set(list.map(p => p.year))].sort((a, b) => b - a);
   $("list").innerHTML = list.length ? years.map(y => `<div class="section-title">${esc(y)}</div><div class="grid">${
     list.filter(p => p.year === y).map(p => `<a class="prod" href="checklist.html?p=${encodeURIComponent(p.slug)}">
@@ -45,7 +69,8 @@ window.onFavsChanged = favCount;
 $("search").addEventListener("input", render);
 (async () => {
   favCount();
-  try { PRODUCTS = (await loadJSON("products.json")).products; render(); }
+  const h = decodeURIComponent(location.hash.slice(1)); if (LINES.includes(h)) LINE = h;
+  try { PRODUCTS = (await loadJSON("products.json")).products; renderTabs(); render(); }
   catch (e) { $("list").innerHTML = `<div class="empty">無法載入產品清單：${esc(e.message)}</div>`; }
 })();
 </script>

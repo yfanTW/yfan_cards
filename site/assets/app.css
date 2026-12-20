@@ -224,3 +224,6 @@ textarea.input { width: 100%; min-height: 90px; font-family: ui-monospace, Conso
 .report-box .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
 .report-box .btn.primary { background: #3b82f6; border-color: #3b82f6; color: #fff; }
 .report-box .btn:disabled { opacity: .6; }
+
+/* Product line tabs on the home page */
+.linetabs { flex-wrap: wrap; width: fit-content; max-width: 100%; margin: 4px 0 12px; }
