@@ -13833,7 +13833,10 @@
       "set": "MLB Rookie Debut Patch Autographs",
       "rc": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "pulled": true,
+      "ref_image": "images/cards/2025-topps-chrome-update-series-baseball/mlb-rookie-debut-patch-autographs__rdpa-ry.webp",
+      "ref_image_v": 1798044903
     },
     {
       "id": "mlb-rookie-debut-patch-autographs/rdpa-rya",
@@ -14008,7 +14011,10 @@
       "set": "MLB Rookie Debut Patch Autographs",
       "rc": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "pulled": true,
+      "ref_image": "images/cards/2025-topps-chrome-update-series-baseball/mlb-rookie-debut-patch-autographs__rdpa-sr.webp",
+      "ref_image_v": 1798044903
     },
     {
       "id": "mlb-rookie-debut-patch-autographs/rdpa-ss",
@@ -14189,7 +14195,10 @@
       "set": "MLB Rookie Debut Patch Autographs",
       "rc": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "pulled": true,
+      "ref_image": "images/cards/2025-topps-chrome-update-series-baseball/mlb-rookie-debut-patch-autographs__rdpa-to.webp",
+      "ref_image_v": 1798044903
     },
     {
       "id": "mlb-rookie-debut-patch-autographs/rdpa-tp",
@@ -14200,7 +14209,10 @@
       "set": "MLB Rookie Debut Patch Autographs",
       "rc": true,
       "tags": [],
-      "note": ""
+      "note": "",
+      "pulled": true,
+      "ref_image": "images/cards/2025-topps-chrome-update-series-baseball/mlb-rookie-debut-patch-autographs__rdpa-tp.webp",
+      "ref_image_v": 1798044903
     },
     {
       "id": "mlb-rookie-debut-patch-autographs/rdpa-ts",
