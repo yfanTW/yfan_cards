@@ -192,7 +192,24 @@
     const foot = [`Checklist last updated ${stamp(opt.updated)}.`, (hide ? "Pulled players are hidden." : "Checked players have been pulled.") + "  Players sorted alphabetically within each team."];
     if (tall) { ctx.fillText(foot[0], PAD, H - 56); ctx.fillText(foot[1], PAD, H - 28); }
     else ctx.fillText(foot.join("  "), PAD, H - 28);
+
+    watermark(ctx, W, H, TOP, H - FOOT, PAD, tall);
     return cv;
+  }
+
+  // Signature in the bottom-right corner, plus a faint diagonal repeat over the team boxes
+  // (between y0 and y1) so cropping the image does not remove it.
+  const WATERMARK = "yfan";
+  function watermark(ctx, W, H, y0, y1, pad, tall) {
+    ctx.save();
+    ctx.textAlign = "right"; ctx.fillStyle = "rgba(255,255,255,0.9)"; ctx.font = `800 32px ${FONT}`;
+    ctx.fillText(WATERMARK, W - pad, H - (tall ? 50 : 26));
+    ctx.beginPath(); ctx.rect(0, y0, W, y1 - y0); ctx.clip();
+    ctx.textAlign = "center"; ctx.fillStyle = "rgba(70,85,125,0.13)"; ctx.font = `800 44px ${FONT}`;
+    ctx.translate(W / 2, (y0 + y1) / 2); ctx.rotate(-Math.PI / 7);
+    const R = Math.hypot(W, y1 - y0) / 2 + 100;
+    for (let y = -R, k = 0; y < R; y += 150, k++) for (let x = -R + (k % 2) * 130; x < R; x += 260) ctx.fillText(WATERMARK, x, y);
+    ctx.restore();
   }
 
   const STRIPFONT = `700 19px ${FONT}`;
