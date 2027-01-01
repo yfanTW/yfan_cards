@@ -11,6 +11,7 @@
 (function () {
   // Two layouts: "wide" (landscape, 6 columns, height grows with the list) and
   // "tall" (one phone screen, 1080×2340 = 9:19.5, 4 columns; line height shrinks to fit).
+  // With hidePulled the image is trimmed to its content instead (see draw).
   const LAYOUTS = {
     wide: { W: 1800, PAD: 44, GAP: 18, COLS: 6, NAME: 20, TOP: 250 },
     tall: { W: 1080, H: 2340, PAD: 20, GAP: 10, COLS: 4, NAME: 20, TOP: 290 },
@@ -69,13 +70,16 @@
 
   function draw(opt) {
     const L = LAYOUTS[opt.layout] || LAYOUTS.wide, tall = L === LAYOUTS.tall;
-    const { W, PAD, GAP, COLS } = L;
+    const { PAD, GAP } = L;
     const hide = !!opt.hidePulled;
     const all = groupByTeam(opt.cards, opt.teams).map(g => ({ ...g, total: g.players.length, got: g.players.filter(p => p.pulled).length }));
     const gone = hide ? all.filter(g => g.got === g.total) : [];   // listed in the bottom strip
     const groups = hide ? all.filter(g => g.got < g.total).map(g => ({ ...g, players: g.players.filter(p => !p.pulled) })) : all;
-    const boxW = (W - PAD * 2 - GAP * (COLS - 1)) / COLS;
-    const HEAD = tall ? 38 : 44, BOXPAD = tall ? 6 : 12, MINROWS = tall ? 2 : 4;
+    const boxW = (L.W - PAD * 2 - GAP * (L.COLS - 1)) / L.COLS;
+    // Hidden mode with few teams left: drop unused columns (4 are kept so the header still fits).
+    const COLS = hide ? Math.min(L.COLS, Math.max(4, groups.length)) : L.COLS;
+    const W = Math.round(PAD * 2 + boxW * COLS + GAP * (COLS - 1));
+    const HEAD = tall ? 38 : 44, BOXPAD = tall ? 6 : 12, MINROWS = hide ? 1 : tall ? 2 : 4;
     const strip = gone.length ? wrapNames(gone.map(g => g.team), W - PAD * 2 - 40) : [];
     const STRIP = strip.length ? 52 + strip.length * 28 : 0;
     const TOP = L.TOP, FOOT = (tall ? 84 : 70) + (STRIP ? STRIP + GAP : 0);
@@ -88,7 +92,7 @@
       LINE = Math.max(18, Math.min(32, Math.floor((L.H - fixed) / lines.reduce((a, b) => a + b, 0))));
     }
     const rowH = lines.map(n => HEAD + BOXPAD * 2 + LINE * n);
-    const H = Math.max(tall ? L.H : 0, TOP + 6 + rowH.reduce((a, b) => a + b, 0) + GAP * Math.max(0, rows.length - 1) + FOOT);
+    const H = Math.max(tall && !hide ? L.H : 0, TOP + 6 + rowH.reduce((a, b) => a + b, 0) + GAP * Math.max(0, rows.length - 1) + FOOT);
     const NAMEPX = Math.min(L.NAME, Math.round(LINE * 0.78)), BS = Math.min(18, LINE - 6);
 
     const cv = document.createElement("canvas");
