@@ -131,6 +131,15 @@
       "updated": "2026-12-21",
       "image": "images/2024-topps-chrome-update-series-baseball.webp",
       "image_v": 1797773874
+    },
+    {
+      "slug": "2026-bowman-draft-baseball",
+      "name": "2026 Bowman Draft Baseball",
+      "year": 2026,
+      "brand": "",
+      "sport": "Baseball",
+      "release_date": "",
+      "updated": "2027-01-01"
     }
   ]
 }
