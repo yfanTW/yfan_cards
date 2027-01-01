@@ -139,7 +139,9 @@
       "brand": "",
       "sport": "Baseball",
       "release_date": "",
-      "updated": "2027-01-01"
+      "updated": "2027-01-01",
+      "image": "images/2026-bowman-draft-baseball.webp",
+      "image_v": 1798800994
     }
   ]
 }
