@@ -1,6 +1,17 @@
 {
   "products": [
     {
+      "slug": "2026-bowman-draft-baseball",
+      "name": "2026 Bowman Draft Baseball",
+      "year": 2026,
+      "brand": "",
+      "sport": "Baseball",
+      "release_date": "",
+      "updated": "2027-01-01",
+      "image": "images/2026-bowman-draft-baseball.webp",
+      "image_v": 1798800994
+    },
+    {
       "slug": "2026-topps-museum-collection-wbc",
       "name": "2026 Topps Museum Collection World Baseball Classic",
       "year": 2026,
@@ -131,17 +142,6 @@
       "updated": "2026-12-21",
       "image": "images/2024-topps-chrome-update-series-baseball.webp",
       "image_v": 1797773874
-    },
-    {
-      "slug": "2026-bowman-draft-baseball",
-      "name": "2026 Bowman Draft Baseball",
-      "year": 2026,
-      "brand": "",
-      "sport": "Baseball",
-      "release_date": "",
-      "updated": "2027-01-01",
-      "image": "images/2026-bowman-draft-baseball.webp",
-      "image_v": 1798800994
     }
   ]
 }
