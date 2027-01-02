@@ -63,6 +63,7 @@
 | `first` | 產品開啟 1st 時必填 | `true` / `false`，1st 標記（例如 1st Bowman）。產品沒開啟時不能有這個欄位。 |
 | `tags` | | 其他標記，例如 `["SP", "SSP"]`。`1st` 不放這裡，會自動轉成 `first` 欄位。 |
 | `note` | | 備註，例如 `"Image Variation"`。 |
+| `nation` | | 國家隊，例如 `"Japan"`；多人卡用 ` / ` 分隔，順序和人數要跟 `player` 一致。有這個欄位的產品（例如 WBC），網站會出現「MLB 球隊 / 國家隊」切換。顏色和縮寫同樣放在 `teams.json`。管理介面不顯示這欄，但存檔和重新匯入都會保留；修改用 `edit.py <產品> set <卡> --nation "Japan"`。 |
 
 **產品層級設定 `use_first`**：這個產品是否使用 1st 特殊欄位（預設 false）。開啟後網站會顯示 1st 標籤和「全部 / 1st / 非1st」篩選；關閉時所有卡的 1st 標記會被清除。
 

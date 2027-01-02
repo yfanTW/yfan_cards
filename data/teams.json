@@ -144,6 +144,74 @@
       "abbr": "DOM",
       "color": "#002D62"
     },
+    "Australia": {
+      "abbr": "AUS",
+      "color": "#00843D"
+    },
+    "Brazil": {
+      "abbr": "BRA",
+      "color": "#009739"
+    },
+    "Canada": {
+      "abbr": "CAN",
+      "color": "#D80621"
+    },
+    "Chinese Taipei": {
+      "abbr": "TPE",
+      "color": "#1D4ED8"
+    },
+    "Colombia": {
+      "abbr": "COL",
+      "color": "#B8860B"
+    },
+    "Cuba": {
+      "abbr": "CUB",
+      "color": "#002A8F"
+    },
+    "Czechia": {
+      "abbr": "CZE",
+      "color": "#11457E"
+    },
+    "Great Britain": {
+      "abbr": "GBR",
+      "color": "#012169"
+    },
+    "Israel": {
+      "abbr": "ISR",
+      "color": "#0038B8"
+    },
+    "Italy": {
+      "abbr": "ITA",
+      "color": "#008C45"
+    },
+    "Korea": {
+      "abbr": "KOR",
+      "color": "#0F64CD"
+    },
+    "Mexico": {
+      "abbr": "MEX",
+      "color": "#006341"
+    },
+    "Netherlands": {
+      "abbr": "NED",
+      "color": "#D9580D"
+    },
+    "Nicaragua": {
+      "abbr": "NCA",
+      "color": "#0067C6"
+    },
+    "Panama": {
+      "abbr": "PAN",
+      "color": "#DA121A"
+    },
+    "Puerto Rico": {
+      "abbr": "PUR",
+      "color": "#C8102E"
+    },
+    "Venezuela": {
+      "abbr": "VEN",
+      "color": "#7B1E3A"
+    },
     "Non-MLB": {
       "abbr": "NON",
       "color": "#64748b"

@@ -26,6 +26,10 @@
     <button class="btn" data-v="stats">統計</button>
     <button class="btn" data-v="teams">球隊</button>
   </div>
+  <div class="seg viewtoggle" id="by" hidden title="球隊分類方式">
+    <button class="btn on" data-v="team">MLB 球隊</button>
+    <button class="btn" data-v="nation">國家隊</button>
+  </div>
 
   <div class="panel" id="controls" hidden>
     <div class="row">
@@ -68,17 +72,23 @@
 <script>
 const slug = new URLSearchParams(location.search).get("p") || "";
 let PROD = null;
-const S = { q: "", group: "All", set: "All", team: "All", sort: "order", rc: "All", first: "All", pulled: "All", fav: false, view: "list" };
+const S = { q: "", group: "All", set: "All", team: "All", sort: "order", rc: "All", first: "All", pulled: "All", fav: false, view: "list", by: "team" };
 const OPEN = new Set();     // expanded stats rows ("team:..." / "player:...")
 const SHOW_ALL = new Set(); // stats lists showing more than the top 15
 const TOP = 15;
 const T = { cols: "group", sort: "total", desc: true, team: null };   // team view state
 const $ = id => document.getElementById(id);
 
+// Products whose cards carry a "nation" field (e.g. World Baseball Classic) can be grouped by
+// national team instead of MLB club. Everything team-related reads the team through teamOf().
+function teamOf(c) { return S.by === "nation" ? c.nation || "未標示" : c.team; }
+function shown(c) { return S.by === "nation" ? { ...c, team: teamOf(c) } : c; }
+const teamWord = () => S.by === "nation" ? "國家隊" : "球隊";
+
 function matches(c, i) {
   if (S.group !== "All" && c.group !== S.group) return false;
   if (S.set !== "All" && c.set !== S.set) return false;
-  if (S.team !== "All" && !splitMulti(c.team).some(t => franchise(t) === S.team)) return false;
+  if (S.team !== "All" && !splitMulti(teamOf(c)).some(t => franchise(t) === S.team)) return false;
   if (S.rc === "RC" && !c.rc) return false;
   if (S.rc === "Non-RC" && c.rc) return false;
   if (S.first === "1st" && !c.first) return false;
@@ -87,7 +97,7 @@ function matches(c, i) {
   if (S.pulled === "only" && !c.pulled) return false;
   if (S.fav && !Fav.hasCard(slug, c) && !Fav.anyPlayer(c.player)) return false;
   if (S.q) {
-    const hay = playerKey([c.player, c.no, c.team, c.set, c.note, (c.tags || []).join(" "), c.first ? "1st" : ""].join(" "));
+    const hay = playerKey([c.player, c.no, c.team, c.nation || "", c.set, c.note, (c.tags || []).join(" "), c.first ? "1st" : ""].join(" "));
     if (!playerKey(S.q).split(" ").every(w => hay.includes(w))) return false;
   }
   return true;
@@ -119,8 +129,8 @@ function renderControls() {
   $("sets").innerHTML = sets.length > 1 ? ["All", ...sets].map(s =>
     `<button class="pill ${S.set === s ? "on" : ""}" data-v="${esc(s)}">${s === "All" ? "所有子系列" : esc(s)}` +
     ` <span class="pcount">(${s === "All" ? inGroup.length : setCount.get(s)})</span></button>`).join("") : "";
-  const teams = [...new Set(PROD.cards.flatMap(c => splitMulti(c.team).map(franchise)))].sort();
-  $("team").innerHTML = `<option value="All">所有球隊</option>` + teams.map(t =>
+  const teams = [...new Set(PROD.cards.flatMap(c => splitMulti(teamOf(c)).map(franchise)))].sort();
+  $("team").innerHTML = `<option value="All">所有${teamWord()}</option>` + teams.map(t =>
     `<option value="${esc(t)}" ${S.team === t ? "selected" : ""}>${esc(t)}</option>`).join("");
   document.querySelectorAll("#rc .btn").forEach(b => b.classList.toggle("on", b.dataset.v === S.rc));
   document.querySelectorAll("#first .btn").forEach(b => b.classList.toggle("on", b.dataset.v === S.first));
@@ -139,7 +149,7 @@ function renderList() {
   const by = {
     number: (a, b) => collator.compare(a[0].no, b[0].no),
     player: (a, b) => collator.compare(a[0].player, b[0].player),
-    team: (a, b) => collator.compare(franchise(a[0].team), franchise(b[0].team)) || collator.compare(a[0].no, b[0].no),
+    team: (a, b) => collator.compare(franchise(teamOf(a[0])), franchise(teamOf(b[0]))) || collator.compare(a[0].no, b[0].no),
   }[S.sort];
   const filtered = S.q || S.group !== "All" || S.set !== "All" || S.team !== "All" || S.rc !== "All" || S.first !== "All" || S.pulled !== "All" || S.fav;
   $("count").innerHTML = `顯示 <strong>${rows.length}</strong> / ${PROD.cards.length} 張卡片` +
@@ -148,13 +158,13 @@ function renderList() {
   if (S.view === "stats") { $("list").innerHTML = renderStats(rows); return; }
   if (S.view === "teams") { $("list").innerHTML = T.team ? renderTeamDetail(rows, T.team) : renderTeamTable(rows); return; }
 
-  if (by) { rows.sort(by); $("list").innerHTML = `<div class="cards">${rows.map(([c, i]) => cardRow(slug, c, i)).join("")}</div>`; return; }
+  if (by) { rows.sort(by); $("list").innerHTML = `<div class="cards">${rows.map(([c, i]) => cardRow(slug, shown(c), i)).join("")}</div>`; return; }
   // Original order: grouped by set with a heading.
   let html = "", cur = null, buf = [];
   const flush = () => { if (cur !== null) html += `<div class="sethead">${esc(cur)} <small>${buf.length} 張</small></div><div class="cards">${buf.join("")}</div>`; };
   for (const [c, i] of rows) {
     if (c.set !== cur) { flush(); cur = c.set; buf = []; }
-    buf.push(cardRow(slug, c, i));
+    buf.push(cardRow(slug, shown(c), i));
   }
   flush();
   $("list").innerHTML = html;
@@ -166,7 +176,7 @@ function renderStats(rows) {
   const push = (m, k, v) => { if (!m.has(k)) m.set(k, []); m.get(k).push(v); };
   for (const r of rows) {
     const c = r[0];
-    const teams = splitMulti(c.team), players = splitMulti(c.player);
+    const teams = splitMulti(teamOf(c)), players = splitMulti(c.player);
     new Set(teams.map(franchise)).forEach(t => push(teamCards, t, r));   // a card counts once per team
     players.forEach((p, j) => {
       push(playerCards, p, r);
@@ -184,13 +194,13 @@ function renderStats(rows) {
     ...(PROD.use_first ? [["1st", cards.filter(c => c.first).length, "#22d3ee"]] : []),
     ["簽名卡", cards.filter(c => /Autograph/.test(c.group)).length, "#10b981"],
     ...((PROD.pulled_sets || []).length ? [["已抽出", cards.filter(c => c.pulled).length, "#f43f5e"]] : []),
-    ["球隊數", teamCards.size, "#f97316"],
+    [teamWord() + "數", teamCards.size, "#f97316"],
     ["球員數", playerCards.size, "#f472b6"],
   ];
   const sets = new Map(); cards.forEach(c => sets.set(c.set, (sets.get(c.set) || 0) + 1));
   return `<div class="chips">${chips.map(([l, v, col]) => `<div class="chip"><span>${l}</span><b style="color:${col}">${v}</b></div>`).join("")}</div>
   <div class="statgrid">
-    ${rankBox("teams", "球隊出現次數", "支球隊", [...teamCards].map(([t, rs]) => ({ key: "team:" + t, name: t, team: t, rows: rs })))}
+    ${rankBox("teams", teamWord() + "出現次數", "支" + teamWord(), [...teamCards].map(([t, rs]) => ({ key: "team:" + t, name: t, team: t, rows: rs })))}
     ${rankBox("players", "球員出現次數", "名球員", [...playerCards].map(([p, rs]) => ({ key: "player:" + p, name: p, team: playerTeam.get(p), rows: rs, rc: playerRC.has(p), first: playerFirst.has(p) })))}
     ${sets.size > 1 ? rankBox("sets", "子系列卡數", "個子系列", [...sets].map(([s, n]) => ({ key: "set:" + s, name: s, count: n })), true) : ""}
   </div>`;
@@ -216,7 +226,7 @@ function rankBox(id, title, unit, items, plain) {
           ${star}<span class="rcount">${it.count}</span>
         </div>
         <div class="bar"><div style="width:${Math.max(2, Math.round(it.count / max * 100))}%;background:${esc(info.color)}cc"></div></div>
-        ${open ? `<div class="cards mini">${it.rows.map(([c, i]) => cardRow(slug, c, i)).join("")}</div>` : ""}
+        ${open ? `<div class="cards mini">${it.rows.map(([c, i]) => cardRow(slug, shown(c), i)).join("")}</div>` : ""}
       </div>`;
     }).join("")}
     ${items.length > TOP ? `<button class="morebtn" data-more="${id}">${all ? `收起（顯示前 ${TOP} 名）` : `展開全部（共 ${items.length} ${unit}）`}</button>` : ""}
@@ -224,7 +234,7 @@ function rankBox(id, title, unit, items, plain) {
 }
 
 // ── Team view: per-team counts under each condition, and per-team card lists ──
-function teamsOf(c) { return [...new Set(splitMulti(c.team).map(franchise))]; }
+function teamsOf(c) { return [...new Set(splitMulti(teamOf(c)).map(franchise))]; }
 
 // Count columns: totals and specials first, then one column per group or per set.
 function teamColumns(rows) {
@@ -264,11 +274,11 @@ function renderTeamTable(rows) {
         <button class="btn ${T.cols === "group" ? "on" : ""}" data-cols="group">依大分類</button>
         <button class="btn ${T.cols === "set" ? "on" : ""}" data-cols="set">依子系列</button>
       </div>
-      <span class="hint">${list.length} 支球隊 · 點欄位標題排序 · 點球隊看卡片清單</span>
+      <span class="hint">${list.length} 支${teamWord()} · 點欄位標題排序 · 點球隊看卡片清單</span>
     </div>
     <div class="tablewrap"><table class="ttable">
       <thead><tr>
-        <th class="tname" data-sort="name">球隊${arrow("name")}</th>
+        <th class="tname" data-sort="name">${teamWord()}${arrow("name")}</th>
         ${cols.map(c => `<th data-sort="${esc(c.k)}" class="${c.cls || ""}">${esc(c.label)}${arrow(c.k)}</th>`).join("")}
       </tr></thead>
       <tbody>${list.map(e => {
@@ -281,7 +291,7 @@ function renderTeamTable(rows) {
       }).join("")}</tbody>
       <tfoot><tr><td class="tname">合計（卡片數）</td>${cols.map(c => `<td class="${c.cls || ""}">${totals[c.k]}</td>`).join("")}</tr></tfoot>
     </table></div>
-    <div class="hint" style="margin-top:8px">雙人卡會同時算進兩支球隊，所以各隊加總可能大於合計。</div>`;
+    <div class="hint" style="margin-top:8px">雙人卡會同時算進兩支${teamWord()}（同隊只算一次），所以各隊加總可能大於合計。</div>`;
 }
 
 function renderTeamDetail(rows, team) {
@@ -292,7 +302,7 @@ function renderTeamDetail(rows, team) {
   // Players on this team (a dual card's other player may be on another team).
   const players = new Map();
   for (const [c] of mine) {
-    const ps = splitMulti(c.player), ts = splitMulti(c.team);
+    const ps = splitMulti(c.player), ts = splitMulti(teamOf(c));
     ps.forEach((p, j) => {
       const pt = franchise(ts[j] || ts[0] || "");
       if (pt !== team && ps.length > 1) return;
@@ -306,10 +316,10 @@ function renderTeamDetail(rows, team) {
   for (const g of PROD.groups) for (const [c, i] of mine.filter(r => r[0].group === g)) {
     const head = g + " · " + c.set;
     if (head !== cur) { flush(); cur = head; buf = []; }
-    buf.push(cardRow(slug, c, i));
+    buf.push(cardRow(slug, shown(c), i));
   }
   flush();
-  return `<button class="linkbtn" id="tback" style="margin:0 0 12px">← 所有球隊</button>
+  return `<button class="linkbtn" id="tback" style="margin:0 0 12px">← 所有${teamWord()}</button>
     <div class="teamhead" style="--team:${esc(info.color)}">
       <span class="abbr big" style="background:${esc(info.color)}">${esc(info.abbr)}</span>
       <div><div class="tht">${esc(team)}</div><div class="sub">${mine.length} 張卡片 · ${plist.length} 位球員</div></div>
@@ -326,18 +336,28 @@ function renderTeamDetail(rows, team) {
 function render() { renderControls(); renderList(); }
 window.onFavsChanged = renderList;
 
-// URL hash keeps the view shareable: #stats, #teams, #team=New%20York%20Yankees
+// URL hash keeps the view shareable: #stats, #teams, #team=New%20York%20Yankees.
+// National-team grouping adds a prefix: #nation, #nation:teams, #nation:team=Japan
 function syncHash() {
-  const h = S.view === "teams" && T.team ? "#team=" + encodeURIComponent(T.team) : S.view !== "list" ? "#" + S.view : "";
+  let h = S.view === "teams" && T.team ? "#team=" + encodeURIComponent(T.team) : S.view !== "list" ? "#" + S.view : "";
+  if (S.by === "nation") h = "#nation" + (h ? ":" + h.slice(1) : "");
   history.replaceState(null, "", location.pathname + location.search + h);
 }
+let HAS_NATION = false;
+function setBy(by) {
+  if (S.by !== by) { S.by = by; S.team = "All"; T.team = null; OPEN.clear(); }
+  document.querySelectorAll("#by .btn").forEach(x => x.classList.toggle("on", x.dataset.v === by));
+}
 function readHash() {
-  const h = decodeURIComponent(location.hash.slice(1));
+  let h = decodeURIComponent(location.hash.slice(1));
+  const nation = HAS_NATION && /^nation(:|$)/.test(h);
+  h = h.replace(/^nation(:|$)/, "");
+  setBy(nation ? "nation" : "team");
   const view = h.startsWith("team=") ? "teams" : ["stats", "teams"].includes(h) ? h : "list";
   S.view = view;
   T.team = h.startsWith("team=") ? h.slice(5) : null;
   document.querySelectorAll("#view .btn").forEach(x => x.classList.toggle("on", x.dataset.v === view));
-  renderList();
+  render();
 }
 window.addEventListener("hashchange", () => PROD && readHash());
 
@@ -360,6 +380,13 @@ $("view").addEventListener("click", e => {
   T.team = null;
   syncHash();
   renderList();
+});
+$("by").addEventListener("click", e => {
+  const b = e.target.closest("[data-v]"); if (!b) return;
+  setBy(b.dataset.v);
+  track("team_by_change", { product: slug, by: S.by });
+  syncHash();
+  render();
 });
 $("list").addEventListener("click", e => {
   if (e.target.closest("[data-act]")) return;   // favourite buttons are handled by the document listener
@@ -420,6 +447,8 @@ document.addEventListener("click", e => {
     if (tracked.length) $("subtitle").textContent += ` · ${PROD.cards.filter(c => c.pulled).length} / ${tracked.length} 張已抽出`;
     $("controls").hidden = false;
     $("view").hidden = false;
+    HAS_NATION = PROD.cards.some(c => c.nation);
+    $("by").hidden = !HAS_NATION;
     readHash();
     render();
   } catch (e) {

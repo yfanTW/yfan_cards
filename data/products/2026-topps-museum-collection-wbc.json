@@ -20,7 +20,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/2",
@@ -31,7 +32,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Chinese Taipei"
     },
     {
       "id": "base/3",
@@ -42,7 +44,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/4",
@@ -53,7 +56,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/5",
@@ -64,7 +68,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/6",
@@ -75,7 +80,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "base/7",
@@ -86,7 +92,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "base/8",
@@ -97,7 +104,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "base/9",
@@ -108,7 +116,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/10",
@@ -119,7 +128,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/11",
@@ -130,7 +140,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/12",
@@ -141,7 +152,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/13",
@@ -152,7 +164,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "base/14",
@@ -163,7 +176,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/15",
@@ -174,7 +188,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "base/16",
@@ -185,7 +200,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/17",
@@ -196,7 +212,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Panama"
     },
     {
       "id": "base/18",
@@ -207,7 +224,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "base/19",
@@ -218,7 +236,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Brazil"
     },
     {
       "id": "base/20",
@@ -229,7 +248,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "base/21",
@@ -240,7 +260,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "base/22",
@@ -251,7 +272,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/23",
@@ -262,7 +284,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/24",
@@ -273,7 +296,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "base/25",
@@ -284,7 +308,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "base/26",
@@ -295,7 +320,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "base/27",
@@ -306,7 +332,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/28",
@@ -317,7 +344,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Nicaragua"
     },
     {
       "id": "base/29",
@@ -328,7 +356,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/30",
@@ -339,7 +368,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "base/31",
@@ -350,7 +380,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "base/32",
@@ -361,7 +392,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/33",
@@ -372,7 +404,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/34",
@@ -383,7 +416,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/35",
@@ -394,7 +428,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/36",
@@ -405,7 +440,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "base/37",
@@ -416,7 +452,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "base/38",
@@ -427,7 +464,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "base/39",
@@ -438,7 +476,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/40",
@@ -449,7 +488,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/41",
@@ -460,7 +500,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/42",
@@ -471,7 +512,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/43",
@@ -482,7 +524,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Chinese Taipei"
     },
     {
       "id": "base/44",
@@ -493,7 +536,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "base/45",
@@ -504,7 +548,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "base/46",
@@ -515,7 +560,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/47",
@@ -526,7 +572,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/48",
@@ -537,7 +584,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/49",
@@ -548,7 +596,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "base/50",
@@ -559,7 +608,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/51",
@@ -570,7 +620,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/52",
@@ -581,7 +632,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Colombia"
     },
     {
       "id": "base/53",
@@ -592,7 +644,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/54",
@@ -603,7 +656,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "base/55",
@@ -614,7 +668,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/56",
@@ -625,7 +680,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Panama"
     },
     {
       "id": "base/57",
@@ -636,7 +692,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/58",
@@ -647,7 +704,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Colombia"
     },
     {
       "id": "base/59",
@@ -658,7 +716,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "base/60",
@@ -669,7 +728,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/61",
@@ -680,7 +740,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/62",
@@ -691,7 +752,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/63",
@@ -702,7 +764,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/64",
@@ -713,7 +776,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Cuba"
     },
     {
       "id": "base/65",
@@ -724,7 +788,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "base/66",
@@ -735,7 +800,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/67",
@@ -746,7 +812,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "base/68",
@@ -757,7 +824,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Czechia"
     },
     {
       "id": "base/69",
@@ -768,7 +836,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "base/70",
@@ -779,7 +848,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/71",
@@ -790,7 +860,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "base/72",
@@ -801,7 +872,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Chinese Taipei"
     },
     {
       "id": "base/73",
@@ -812,7 +884,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "base/74",
@@ -823,7 +896,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Cuba"
     },
     {
       "id": "base/75",
@@ -834,7 +908,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "base/76",
@@ -845,7 +920,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/77",
@@ -856,7 +932,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "base/78",
@@ -867,7 +944,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/79",
@@ -878,7 +956,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "base/80",
@@ -889,7 +968,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "base/81",
@@ -900,7 +980,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/82",
@@ -911,7 +992,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/83",
@@ -922,7 +1004,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/84",
@@ -933,7 +1016,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/85",
@@ -944,7 +1028,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/86",
@@ -955,7 +1040,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/87",
@@ -966,7 +1052,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "base/88",
@@ -977,7 +1064,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/89",
@@ -988,7 +1076,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "base/90",
@@ -999,7 +1088,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/91",
@@ -1010,7 +1100,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "base/92",
@@ -1021,7 +1112,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "base/93",
@@ -1032,7 +1124,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "base/94",
@@ -1043,7 +1136,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "base/95",
@@ -1054,7 +1148,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Colombia"
     },
     {
       "id": "base/96",
@@ -1065,7 +1160,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Brazil"
     },
     {
       "id": "base/97",
@@ -1076,7 +1172,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "base/98",
@@ -1087,7 +1184,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Panama"
     },
     {
       "id": "base/99",
@@ -1098,7 +1196,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "base/100",
@@ -1109,7 +1208,8 @@
       "set": "Base",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-ag",
@@ -1120,7 +1220,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "archival-autographs/aa-ak",
@@ -1131,7 +1232,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "archival-autographs/aa-ar",
@@ -1142,7 +1244,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "archival-autographs/aa-bb",
@@ -1153,7 +1256,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-bbe",
@@ -1164,7 +1268,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "archival-autographs/aa-bt",
@@ -1175,7 +1280,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-cc",
@@ -1186,7 +1292,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "archival-autographs/aa-db",
@@ -1197,7 +1304,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-dn",
@@ -1208,7 +1316,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-ec",
@@ -1219,7 +1328,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-er",
@@ -1230,7 +1340,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "archival-autographs/aa-et",
@@ -1241,7 +1352,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "archival-autographs/aa-gp",
@@ -1252,7 +1364,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "archival-autographs/aa-hf",
@@ -1263,7 +1376,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "archival-autographs/aa-hk",
@@ -1274,7 +1388,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "archival-autographs/aa-ja",
@@ -1285,7 +1400,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "archival-autographs/aa-jc",
@@ -1296,7 +1412,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-jca",
@@ -1307,7 +1424,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Panama"
     },
     {
       "id": "archival-autographs/aa-jch",
@@ -1318,7 +1436,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "archival-autographs/aa-jd",
@@ -1329,7 +1448,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "archival-autographs/aa-jl",
@@ -1340,7 +1460,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "archival-autographs/aa-jm",
@@ -1351,7 +1472,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-js",
@@ -1362,7 +1484,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "archival-autographs/aa-ko",
@@ -1373,7 +1496,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "archival-autographs/aa-kt",
@@ -1384,7 +1508,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-la",
@@ -1395,7 +1520,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "archival-autographs/aa-lh",
@@ -1406,7 +1532,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "archival-autographs/aa-lj",
@@ -1417,7 +1544,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Panama"
     },
     {
       "id": "archival-autographs/aa-lw",
@@ -1428,7 +1556,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-ml",
@@ -1439,7 +1568,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "archival-autographs/aa-mm",
@@ -1450,7 +1580,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "archival-autographs/aa-mmi",
@@ -1461,7 +1592,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-mv",
@@ -1472,7 +1604,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Nicaragua"
     },
     {
       "id": "archival-autographs/aa-my",
@@ -1483,7 +1616,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "archival-autographs/aa-nm",
@@ -1494,7 +1628,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-oa",
@@ -1505,7 +1640,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "archival-autographs/aa-oc",
@@ -1516,7 +1652,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "archival-autographs/aa-rs",
@@ -1527,7 +1664,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "archival-autographs/aa-sa",
@@ -1538,7 +1676,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-sal",
@@ -1549,7 +1688,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-sw",
@@ -1560,7 +1700,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "archival-autographs/aa-tb",
@@ -1571,7 +1712,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "archival-autographs/aa-tc",
@@ -1582,7 +1724,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Chinese Taipei"
     },
     {
       "id": "archival-autographs/aa-ts",
@@ -1593,7 +1736,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-vp",
@@ -1604,7 +1748,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "archival-autographs/aa-wa",
@@ -1615,7 +1760,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "archival-autographs/aa-ws",
@@ -1626,7 +1772,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "archival-autographs/aa-zd",
@@ -1637,7 +1784,8 @@
       "set": "Archival Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ab",
@@ -1648,7 +1796,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-aj",
@@ -1659,7 +1808,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ajo",
@@ -1670,7 +1820,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ap",
@@ -1681,7 +1832,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ape",
@@ -1692,7 +1844,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-bh",
@@ -1703,7 +1856,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-bt",
@@ -1714,7 +1868,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-bw",
@@ -1725,7 +1880,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ck",
@@ -1736,7 +1892,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-cr",
@@ -1747,7 +1904,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ft",
@@ -1758,7 +1916,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-gh",
@@ -1769,7 +1928,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-gp",
@@ -1780,7 +1940,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-hf",
@@ -1791,7 +1952,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "atelier-autographed-book-card/aabc-hk",
@@ -1802,7 +1964,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "atelier-autographed-book-card/aabc-jac",
@@ -1813,7 +1976,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "atelier-autographed-book-card/aabc-jc",
@@ -1824,7 +1988,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "atelier-autographed-book-card/aabc-jca",
@@ -1835,7 +2000,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-jh",
@@ -1846,7 +2012,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "atelier-autographed-book-card/aabc-jr",
@@ -1857,7 +2024,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-js",
@@ -1868,7 +2036,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ko",
@@ -1879,7 +2048,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ks",
@@ -1890,7 +2060,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-kt",
@@ -1901,7 +2072,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "atelier-autographed-book-card/aabc-mm",
@@ -1912,7 +2084,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "atelier-autographed-book-card/aabc-mma",
@@ -1923,7 +2096,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-nm",
@@ -1934,7 +2108,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-oa",
@@ -1945,7 +2120,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "atelier-autographed-book-card/aabc-oc",
@@ -1956,7 +2132,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "atelier-autographed-book-card/aabc-pc",
@@ -1967,7 +2144,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ps",
@@ -1978,7 +2156,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ra",
@@ -1989,7 +2168,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-rac",
@@ -2000,7 +2180,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "atelier-autographed-book-card/aabc-so",
@@ -2011,7 +2192,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "atelier-autographed-book-card/aabc-tb",
@@ -2022,7 +2204,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ts",
@@ -2033,7 +2216,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-vg",
@@ -2044,7 +2228,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "atelier-autographed-book-card/aabc-ws",
@@ -2055,7 +2240,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "atelier-autographed-book-card/aabc-yy",
@@ -2066,7 +2252,8 @@
       "set": "Atelier Autographed Book Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ab",
@@ -2077,7 +2264,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ag",
@@ -2088,7 +2276,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-aj",
@@ -2099,7 +2288,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ak",
@@ -2110,7 +2300,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-an",
@@ -2121,7 +2312,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-bb",
@@ -2132,7 +2324,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-bh",
@@ -2143,7 +2336,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-bt",
@@ -2154,7 +2348,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-bw",
@@ -2165,7 +2360,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-cr",
@@ -2176,7 +2372,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-dc",
@@ -2187,7 +2384,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-dj",
@@ -2198,7 +2396,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-et",
@@ -2209,7 +2408,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ft",
@@ -2220,7 +2420,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-gh",
@@ -2231,7 +2432,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-gp",
@@ -2242,7 +2444,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-hb",
@@ -2253,7 +2456,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-hf",
@@ -2264,7 +2468,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-hk",
@@ -2275,7 +2480,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-hry",
@@ -2286,7 +2492,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ja",
@@ -2297,7 +2504,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jac",
@@ -2308,7 +2516,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jar",
@@ -2319,7 +2528,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jc",
@@ -2330,7 +2540,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jch",
@@ -2341,7 +2552,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jcj",
@@ -2352,7 +2564,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jd",
@@ -2363,7 +2576,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jo",
@@ -2374,7 +2588,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-jr",
@@ -2385,7 +2600,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-js",
@@ -2396,7 +2612,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ks",
@@ -2407,7 +2624,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-la",
@@ -2418,7 +2636,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ls",
@@ -2429,7 +2648,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-lw",
@@ -2440,7 +2660,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-mb",
@@ -2451,7 +2672,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-mm",
@@ -2462,7 +2684,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-mma",
@@ -2473,7 +2696,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-mmi",
@@ -2484,7 +2708,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-nm",
@@ -2495,7 +2720,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-oa",
@@ -2506,7 +2732,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-oca",
@@ -2517,7 +2744,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ol",
@@ -2528,7 +2756,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-pc",
@@ -2539,7 +2768,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-pg",
@@ -2550,7 +2780,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ps",
@@ -2561,7 +2792,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ra",
@@ -2572,7 +2804,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-rar",
@@ -2583,7 +2816,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-so",
@@ -2594,7 +2828,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ss",
@@ -2605,7 +2840,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-vp",
@@ -2616,7 +2852,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-wa",
@@ -2627,7 +2864,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-ws",
@@ -2638,7 +2876,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "single-player-signature-swatches-relic-autographs/dra-yy",
@@ -2649,7 +2888,8 @@
       "set": "Single Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-aa",
@@ -2660,7 +2900,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico / Mexico"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-ac",
@@ -2671,7 +2912,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela / Venezuela"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-ar",
@@ -2682,7 +2924,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands / Netherlands"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-bb",
@@ -2693,7 +2936,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA / USA"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-bt",
@@ -2704,7 +2948,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA / USA"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-cl",
@@ -2715,7 +2960,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada / Canada"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-cm",
@@ -2726,7 +2972,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic / Dominican Republic"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-cp",
@@ -2737,7 +2984,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy / Italy"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-jo",
@@ -2748,7 +2996,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan / USA"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-lk",
@@ -2759,7 +3008,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea / Korea"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-mm",
@@ -2770,7 +3020,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA / USA"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-my",
@@ -2781,7 +3032,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan / Japan"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-om",
@@ -2792,7 +3044,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan / Japan"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-sg",
@@ -2803,7 +3056,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA / USA"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-ss",
@@ -2814,7 +3068,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA / USA"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-st",
@@ -2825,7 +3080,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic / Dominican Republic"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-tg",
@@ -2836,7 +3092,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela / Venezuela"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-wh",
@@ -2847,7 +3104,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA / USA"
     },
     {
       "id": "dual-player-signature-swatches-relic-autographs/dar-ys",
@@ -2858,7 +3116,8 @@
       "set": "Dual Player Signature Swatches Relic Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan / Japan"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ab",
@@ -2869,7 +3128,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-aj",
@@ -2880,7 +3140,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ak",
@@ -2891,7 +3152,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-bb",
@@ -2902,7 +3164,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-bh",
@@ -2913,7 +3176,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-bt",
@@ -2924,7 +3188,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-bw",
@@ -2935,7 +3200,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ck",
@@ -2946,7 +3212,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ft",
@@ -2957,7 +3224,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-gh",
@@ -2968,7 +3236,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-gp",
@@ -2979,7 +3248,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-hf",
@@ -2990,7 +3260,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-hk",
@@ -3001,7 +3272,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jac",
@@ -3012,7 +3284,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jar",
@@ -3023,7 +3296,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jc",
@@ -3034,7 +3308,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jca",
@@ -3045,7 +3320,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jch",
@@ -3056,7 +3332,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jd",
@@ -3067,7 +3344,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jl",
@@ -3078,7 +3356,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-jr",
@@ -3089,7 +3368,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-js",
@@ -3100,7 +3380,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ks",
@@ -3111,7 +3392,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-mb",
@@ -3122,7 +3404,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-mm",
@@ -3133,7 +3416,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-mma",
@@ -3144,7 +3428,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-mmi",
@@ -3155,7 +3440,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-nm",
@@ -3166,7 +3452,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-oc",
@@ -3177,7 +3464,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-pc",
@@ -3188,7 +3476,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-pg",
@@ -3199,7 +3488,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ps",
@@ -3210,7 +3500,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ra",
@@ -3221,7 +3512,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-rac",
@@ -3232,7 +3524,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-rar",
@@ -3243,7 +3536,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-so",
@@ -3254,7 +3548,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ss",
@@ -3265,7 +3560,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-tb",
@@ -3276,7 +3572,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ts",
@@ -3287,7 +3584,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-vg",
@@ -3298,7 +3596,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-vp",
@@ -3309,7 +3608,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-wa",
@@ -3320,7 +3620,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-wc",
@@ -3331,7 +3632,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-ws",
@@ -3342,7 +3644,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "nameplate-patch-relic-book-autographs/nrba-yy",
@@ -3353,7 +3656,8 @@
       "set": "Nameplate Patch Relic Book Autographs",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-ab",
@@ -3364,7 +3668,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-ag",
@@ -3375,7 +3680,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-aj",
@@ -3386,7 +3692,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-ak",
@@ -3397,7 +3704,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "meaningful-material-relics/mmr-an",
@@ -3408,7 +3716,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "meaningful-material-relics/mmr-at",
@@ -3419,7 +3728,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "meaningful-material-relics/mmr-aw",
@@ -3430,7 +3740,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-bb",
@@ -3441,7 +3752,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-bh",
@@ -3452,7 +3764,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-bn",
@@ -3463,7 +3776,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-bt",
@@ -3474,7 +3788,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-bw",
@@ -3485,7 +3800,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-ck",
@@ -3496,7 +3812,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-cm",
@@ -3507,7 +3824,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "meaningful-material-relics/mmr-cq",
@@ -3518,7 +3836,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-cr",
@@ -3529,7 +3848,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "meaningful-material-relics/mmr-cv",
@@ -3540,7 +3860,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "meaningful-material-relics/mmr-dc",
@@ -3551,7 +3872,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-dj",
@@ -3562,7 +3884,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "meaningful-material-relics/mmr-ds",
@@ -3573,7 +3896,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Colombia"
     },
     {
       "id": "meaningful-material-relics/mmr-ed",
@@ -3584,7 +3908,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "meaningful-material-relics/mmr-ej",
@@ -3595,7 +3920,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-es",
@@ -3606,7 +3932,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-eso",
@@ -3617,7 +3944,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Panama"
     },
     {
       "id": "meaningful-material-relics/mmr-et",
@@ -3628,7 +3956,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-ft",
@@ -3639,7 +3968,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-gh",
@@ -3650,7 +3980,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-gp",
@@ -3661,7 +3992,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-gt",
@@ -3672,7 +4004,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-gu",
@@ -3683,7 +4016,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Colombia"
     },
     {
       "id": "meaningful-material-relics/mmr-hb",
@@ -3694,7 +4028,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "meaningful-material-relics/mmr-hc",
@@ -3705,7 +4040,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "meaningful-material-relics/mmr-hf",
@@ -3716,7 +4052,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "meaningful-material-relics/mmr-hi",
@@ -3727,7 +4064,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-hk",
@@ -3738,7 +4076,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "meaningful-material-relics/mmr-hp",
@@ -3749,7 +4088,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "meaningful-material-relics/mmr-hr",
@@ -3760,7 +4100,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "meaningful-material-relics/mmr-hry",
@@ -3771,7 +4112,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "meaningful-material-relics/mmr-ht",
@@ -3782,7 +4124,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-ja",
@@ -3793,7 +4136,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "meaningful-material-relics/mmr-jac",
@@ -3804,7 +4148,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "meaningful-material-relics/mmr-jas",
@@ -3815,7 +4160,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "meaningful-material-relics/mmr-jc",
@@ -3826,7 +4172,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-jch",
@@ -3837,7 +4184,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-jcj",
@@ -3848,7 +4196,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Great Britain"
     },
     {
       "id": "meaningful-material-relics/mmr-jd",
@@ -3859,7 +4208,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "meaningful-material-relics/mmr-jl",
@@ -3870,7 +4220,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "meaningful-material-relics/mmr-jn",
@@ -3881,7 +4232,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-jo",
@@ -3892,7 +4244,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "meaningful-material-relics/mmr-jr",
@@ -3903,7 +4256,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-js",
@@ -3914,7 +4268,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-jt",
@@ -3925,7 +4280,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-kj",
@@ -3936,7 +4292,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "meaningful-material-relics/mmr-kk",
@@ -3947,7 +4304,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-km",
@@ -3958,7 +4316,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-ks",
@@ -3969,7 +4328,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-la",
@@ -3980,7 +4340,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-ls",
@@ -3991,7 +4352,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-lw",
@@ -4002,7 +4364,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-mb",
@@ -4013,7 +4376,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-mm",
@@ -4024,7 +4388,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-mma",
@@ -4035,7 +4400,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-mme",
@@ -4046,7 +4412,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "meaningful-material-relics/mmr-mmi",
@@ -4057,7 +4424,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-mv",
@@ -4068,7 +4436,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Nicaragua"
     },
     {
       "id": "meaningful-material-relics/mmr-na",
@@ -4079,7 +4448,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "meaningful-material-relics/mmr-nm",
@@ -4090,7 +4460,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-oa",
@@ -4101,7 +4472,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "meaningful-material-relics/mmr-oc",
@@ -4112,7 +4484,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-oca",
@@ -4123,7 +4496,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-ol",
@@ -4134,7 +4508,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-pc",
@@ -4145,7 +4520,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-pg",
@@ -4156,7 +4532,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-ps",
@@ -4167,7 +4544,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-ra",
@@ -4178,7 +4556,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-ran",
@@ -4189,7 +4568,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-rar",
@@ -4200,7 +4580,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "meaningful-material-relics/mmr-sa",
@@ -4211,7 +4592,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-sf",
@@ -4222,7 +4604,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Chinese Taipei"
     },
     {
       "id": "meaningful-material-relics/mmr-sg",
@@ -4233,7 +4616,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-sm",
@@ -4244,7 +4628,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-so",
@@ -4255,7 +4640,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-sp",
@@ -4266,7 +4652,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-ss",
@@ -4277,7 +4664,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-ssa",
@@ -4288,7 +4676,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-tb",
@@ -4299,7 +4688,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "meaningful-material-relics/mmr-to",
@@ -4310,7 +4700,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "meaningful-material-relics/mmr-ts",
@@ -4321,7 +4712,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-tsa",
@@ -4332,7 +4724,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-tsu",
@@ -4343,7 +4736,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-vg",
@@ -4354,7 +4748,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "meaningful-material-relics/mmr-vp",
@@ -4365,7 +4760,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "meaningful-material-relics/mmr-wa",
@@ -4376,7 +4772,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-wc",
@@ -4387,7 +4784,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-wca",
@@ -4398,7 +4796,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "meaningful-material-relics/mmr-wco",
@@ -4409,7 +4808,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "meaningful-material-relics/mmr-ws",
@@ -4420,7 +4820,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "meaningful-material-relics/mmr-xb",
@@ -4431,7 +4832,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "meaningful-material-relics/mmr-yk",
@@ -4442,7 +4844,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "meaningful-material-relics/mmr-yy",
@@ -4453,7 +4856,8 @@
       "set": "Meaningful Material Relics",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "wbc-base-relic-card/wbcr-aj",
@@ -4464,7 +4868,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "wbc-base-relic-card/wbcr-ak",
@@ -4475,7 +4880,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "wbc-base-relic-card/wbcr-bh",
@@ -4486,7 +4892,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "wbc-base-relic-card/wbcr-bt",
@@ -4497,7 +4904,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "wbc-base-relic-card/wbcr-bw",
@@ -4508,7 +4916,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "wbc-base-relic-card/wbcr-dh",
@@ -4519,7 +4928,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "wbc-base-relic-card/wbcr-es",
@@ -4530,7 +4940,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "wbc-base-relic-card/wbcr-ft",
@@ -4541,7 +4952,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "wbc-base-relic-card/wbcr-gh",
@@ -4552,7 +4964,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "wbc-base-relic-card/wbcr-jac",
@@ -4563,7 +4976,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Italy"
     },
     {
       "id": "wbc-base-relic-card/wbcr-jc",
@@ -4574,7 +4988,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "wbc-base-relic-card/wbcr-jch",
@@ -4585,7 +5000,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "wbc-base-relic-card/wbcr-jr",
@@ -4596,7 +5012,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "wbc-base-relic-card/wbcr-js",
@@ -4607,7 +5024,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "wbc-base-relic-card/wbcr-ko",
@@ -4618,7 +5036,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "wbc-base-relic-card/wbcr-la",
@@ -4629,7 +5048,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "wbc-base-relic-card/wbcr-mg",
@@ -4640,7 +5060,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "wbc-base-relic-card/wbcr-mm",
@@ -4651,7 +5072,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "wbc-base-relic-card/wbcr-pc",
@@ -4662,7 +5084,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "wbc-base-relic-card/wbcr-ra",
@@ -4673,7 +5096,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "wbc-base-relic-card/wbcr-ran",
@@ -4684,7 +5108,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "wbc-base-relic-card/wbcr-so",
@@ -4695,7 +5120,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "wbc-base-relic-card/wbcr-tb",
@@ -4706,7 +5132,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "wbc-base-relic-card/wbcr-vg",
@@ -4717,7 +5144,8 @@
       "set": "WBC Base Relic Card",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "museum-memorabilia/mm-ag",
@@ -4728,7 +5156,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "museum-memorabilia/mm-bh",
@@ -4739,7 +5168,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "museum-memorabilia/mm-cm",
@@ -4750,7 +5180,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "museum-memorabilia/mm-cq",
@@ -4761,7 +5192,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "museum-memorabilia/mm-cv",
@@ -4772,7 +5204,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "museum-memorabilia/mm-dc",
@@ -4783,7 +5216,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "museum-memorabilia/mm-dj",
@@ -4794,7 +5228,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "museum-memorabilia/mm-ds",
@@ -4805,7 +5240,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Colombia"
     },
     {
       "id": "museum-memorabilia/mm-ed",
@@ -4816,7 +5252,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "museum-memorabilia/mm-ej",
@@ -4827,7 +5264,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "museum-memorabilia/mm-es",
@@ -4838,7 +5276,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "museum-memorabilia/mm-et",
@@ -4849,7 +5288,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "museum-memorabilia/mm-gt",
@@ -4860,7 +5300,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "museum-memorabilia/mm-gu",
@@ -4871,7 +5312,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Colombia"
     },
     {
       "id": "museum-memorabilia/mm-hb",
@@ -4882,7 +5324,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "museum-memorabilia/mm-hc",
@@ -4893,7 +5336,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Israel"
     },
     {
       "id": "museum-memorabilia/mm-hi",
@@ -4904,7 +5348,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-hp",
@@ -4915,7 +5360,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "museum-memorabilia/mm-hry",
@@ -4926,7 +5372,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Korea"
     },
     {
       "id": "museum-memorabilia/mm-ht",
@@ -4937,7 +5384,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-ja",
@@ -4948,7 +5396,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "museum-memorabilia/mm-jas",
@@ -4959,7 +5408,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Mexico"
     },
     {
       "id": "museum-memorabilia/mm-jt",
@@ -4970,7 +5420,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "museum-memorabilia/mm-kj",
@@ -4981,7 +5432,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Netherlands"
     },
     {
       "id": "museum-memorabilia/mm-kk",
@@ -4992,7 +5444,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-la",
@@ -5003,7 +5456,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "museum-memorabilia/mm-mb",
@@ -5014,7 +5468,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "museum-memorabilia/mm-mme",
@@ -5025,7 +5480,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "museum-memorabilia/mm-mv",
@@ -5036,7 +5492,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Nicaragua"
     },
     {
       "id": "museum-memorabilia/mm-ol",
@@ -5047,7 +5504,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "museum-memorabilia/mm-sf",
@@ -5058,7 +5516,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Chinese Taipei"
     },
     {
       "id": "museum-memorabilia/mm-sg",
@@ -5069,7 +5528,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-sm",
@@ -5080,7 +5540,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-ssa",
@@ -5091,7 +5552,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-to",
@@ -5102,7 +5564,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Canada"
     },
     {
       "id": "museum-memorabilia/mm-tsa",
@@ -5113,7 +5576,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-tsu",
@@ -5124,7 +5588,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "museum-memorabilia/mm-wa",
@@ -5135,7 +5600,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "museum-memorabilia/mm-wc",
@@ -5146,7 +5612,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     },
     {
       "id": "museum-memorabilia/mm-wca",
@@ -5157,7 +5624,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Puerto Rico"
     },
     {
       "id": "museum-memorabilia/mm-yk",
@@ -5168,7 +5636,8 @@
       "set": "Museum Memorabilia",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "home-field/ha-1",
@@ -5179,7 +5648,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "home-field/ha-2",
@@ -5190,7 +5660,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "home-field/ha-3",
@@ -5201,7 +5672,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "USA"
     },
     {
       "id": "home-field/ha-4",
@@ -5212,7 +5684,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "home-field/ha-5",
@@ -5223,7 +5696,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "home-field/ha-6",
@@ -5234,7 +5708,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Japan"
     },
     {
       "id": "home-field/ha-7",
@@ -5245,7 +5720,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "home-field/ha-8",
@@ -5256,7 +5732,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Dominican Republic"
     },
     {
       "id": "home-field/ha-9",
@@ -5267,7 +5744,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Australia"
     },
     {
       "id": "home-field/ha-10",
@@ -5278,7 +5756,8 @@
       "set": "Home Field",
       "rc": false,
       "tags": [],
-      "note": ""
+      "note": "",
+      "nation": "Venezuela"
     }
   ],
   "pulled_sets": []
